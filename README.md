@@ -10,7 +10,7 @@
 [![Version](https://img.shields.io/badge/Version-2.0.4%2B42-success?style=flat-square)]()
 [![License](https://img.shields.io/badge/License-Proprietary-lightgrey?style=flat-square)]()
 
-*Developed and maintained by **CodeVista LTD***
+*Developed and maintained by **Gilbert Grunitzky***
 
 </div>
 
