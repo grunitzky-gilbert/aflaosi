@@ -1,0 +1,12 @@
+// This file overrides the namespace for dependencies that don't have it set
+gradle.projectsEvaluated {
+    rootProject.subprojects { subproject ->
+        if (subproject.name.contains('flutter_paystack')) {
+            // Apply namespace to flutter_paystack
+            subproject.android {
+                namespace 'com.example.flutter_paystack'
+            }
+        }
+    }
+}
+

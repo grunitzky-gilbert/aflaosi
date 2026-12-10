@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["TEAM_ID.com.codevista.aflaosi"],
+      "components": [{ "/": "/products*", "comment": "Matches product links" }]
+    }]
+  }
+}

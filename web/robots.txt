@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aflaosi.com/api/aflaosi-links.xml

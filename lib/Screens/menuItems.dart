@@ -1,0 +1,116 @@
+import "package:aflaosi/Screens/aboutUsPage.dart";
+import "package:aflaosi/Screens/return_policy.dart";
+import "package:aflaosi/doc/FAQPage.dart";
+import "package:flutter/material.dart";
+import "package:get/get.dart";
+import 'package:url_launcher/url_launcher.dart';
+
+
+class MenuItems extends StatelessWidget {
+
+  const MenuItems({
+    Key? key,
+  }) : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    Size size = MediaQuery.of(context).size;
+    return Column(
+      children: [
+              Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            _buildMenuItem(
+              icon: Icons.monetization_on,
+              text: 'EARN MONEY',
+              onTap: ()async {
+                // Handle "Make Money" tap action here
+                await launchUrl(Uri.parse("https://partners.aflaosi.com"));
+              },
+            ),
+        
+            // Followers
+            _buildMenuItem(
+              icon: Icons.sell,
+              text: 'SELL',
+              onTap: () async{
+                await launchUrl(Uri.parse("https://business.aflaosi.com"));
+              },
+            ),
+        
+            // Product Management
+            _buildMenuItem(
+              icon: Icons.question_mark,
+              text: 'FQA',
+              onTap: () {
+                Get.to(
+                  () => FAQPage(),
+                );
+              },
+            ),
+
+          ]),
+        Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: [
+            // Make Money
+
+        
+               // Product Management
+            _buildMenuItem(
+              icon: Icons.info,
+              text: 'ABOUT US',
+              onTap: () {
+                Get.to(
+                  () => AboutUsPage(),
+                );
+              },
+            ),
+                    _buildMenuItem(
+              icon: Icons.question_mark,
+              text: 'RETURN & REFUND POLICY',
+              onTap: () {
+                Get.to(
+                  () => ReturnAndRefundPolicyPage(),
+                );
+              },
+            ),
+        
+         _buildMenuItem(
+              icon: Icons.policy,
+              text: 'Policy',
+              onTap: () async{
+                await launchUrl(Uri.parse("https://aflaosi.com/legal"));
+              },
+            ),
+            // FAQ
+          ],
+        ),
+      ],
+    );
+  }
+
+  /// 🔧 Helper method to build a menu item
+  Widget _buildMenuItem({
+    required IconData icon,
+    required String text,
+    required VoidCallback onTap,
+  }) {
+    return InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(12),
+      child: Container(
+        child: Row(
+          children: [
+            Icon(icon, color: Colors.deepPurple),
+            const SizedBox(width: 12),
+            Text(
+              text,
+              style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w500),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
