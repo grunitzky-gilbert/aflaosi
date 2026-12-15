@@ -127,7 +127,7 @@ class GoogleAdsApi {
   }
 }
 /*
- final googleAdsApi = GoogleAdsApi('AIzaSyAcTgmK-hN2tAyW9qXmmDofJddRMxTd32I');
+ final googleAdsApi = GoogleAdsApi('google ads api');
 
   await googleAdsApi.createCampaign(
     campaignName: 'My Campaign',
