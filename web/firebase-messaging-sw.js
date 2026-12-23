@@ -8,13 +8,13 @@ importScripts(
 );
 
 firebase.initializeApp({
-      apiKey: "AIzaSyA2TwbXwKTvAX95_argKWCMxu-jGdj3NZ0",
-      authDomain: "aflaosi.firebaseapp.com",
-      projectId: "aflaosi",
-      storageBucket: "aflaosi.firebasestorage.app",
-      messagingSenderId: "455809497036",
-      appId: "1:455809497036:web:755949a019fd0ad9678f69",
-      measurementId: "G-032Y0LJRG4"
+      apiKey: "key",
+      authDomain: "auth_domain",
+      projectId: "project id",
+      storageBucket: "bucket",
+      messagingSenderId: "senderId",
+      appId: "appId",
+      measurementId: "messurement id"
 });
 
 // Get messaging instance
