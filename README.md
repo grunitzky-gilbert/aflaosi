@@ -91,7 +91,7 @@ Ensure the following tools and credentials are configured in your development en
 
 1. **Clone the repository**
    ```bash
-   git https://github.com/grunitzky-gilbert/aflaosi.git 
+   git clone https://github.com/grunitzky-gilbert/aflaosi.git 
    cd aflaosi
    ```
 
